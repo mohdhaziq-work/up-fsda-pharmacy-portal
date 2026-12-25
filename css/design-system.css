@@ -1,0 +1,395 @@
+/* Healthcare Design System (Mayo Clinic / One Medical Editorial Utilitarianism)
+ * Generous whitespace, calm clinical emerald-teal palette, strict 4/8/16/24/32/48/64 scale.
+ * Flat hairline surfaces (no gradients, no shadows, no frosted blur).
+ */
+
+:root {
+  --brand: #0f5149;
+  --brand-hover: #0a3c36;
+  --brand-soft: #edf5f3;
+  --brand-border: #bdd6d0;
+
+  --canvas: #f7f9f8;
+  --surface: #ffffff;
+  --surface-subtle: #f2f6f4;
+
+  --ink: #14211f;
+  --ink-body: #344542;
+  --ink-muted: #586b68;
+
+  --line: #dfe8e5;
+  --line-strong: #a7bbb6;
+
+  --ok-ink: #14532d;
+  --ok-bg: #eefaf2;
+  --ok-line: #b4e2c5;
+
+  --warn-ink: #7c3f0b;
+  --warn-bg: #fdf6e7;
+  --warn-line: #e9cf9c;
+
+  --danger-ink: #881337;
+  --danger-bg: #fdf2f4;
+  --danger-line: #edc0cb;
+
+  --font-serif: 'Source Serif 4', Georgia, 'Times New Roman', serif;
+  --font-sans: 'IBM Plex Sans', 'Noto Sans Devanagari', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --font-mono: 'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+
+  --s4: 4px;
+  --s8: 8px;
+  --s16: 16px;
+  --s24: 24px;
+  --s32: 32px;
+  --s48: 48px;
+  --s64: 64px;
+
+  --r-sm: 4px;
+  --r-md: 8px;
+
+  --container: 1120px;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  font-size: 16px;
+  scroll-behavior: smooth;
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-sans);
+  font-size: 1rem;
+  line-height: 1.6;
+  color: var(--ink);
+  background-color: var(--canvas);
+  overflow-x: hidden;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+main {
+  flex: 1 0 auto;
+}
+
+h1,
+h2,
+h3,
+h4,
+p,
+ul,
+ol,
+dl,
+dd,
+figure {
+  margin: 0;
+}
+
+h1,
+h2,
+h3 {
+  font-family: var(--font-serif);
+  color: var(--ink);
+  font-weight: 600;
+  line-height: 1.22;
+}
+
+img,
+svg {
+  display: block;
+  max-width: 100%;
+}
+
+a {
+  color: var(--brand);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+a:hover {
+  color: var(--brand-hover);
+}
+
+button,
+input,
+select {
+  font: inherit;
+  color: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+:focus-visible {
+  outline: 2px solid var(--brand);
+  outline-offset: 2px;
+}
+
+.skip-link {
+  position: absolute;
+  left: -9999px;
+  top: var(--s8);
+  z-index: 200;
+  background-color: var(--brand);
+  color: #ffffff;
+  padding: var(--s8) var(--s16);
+  border-radius: var(--r-sm);
+  font-size: 0.875rem;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.skip-link:focus {
+  left: var(--s16);
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+.container {
+  width: 100%;
+  max-width: var(--container);
+  margin-left: auto;
+  margin-right: auto;
+  padding-left: var(--s16);
+  padding-right: var(--s16);
+}
+
+@media (min-width: 768px) {
+  .container {
+    padding-left: var(--s24);
+    padding-right: var(--s24);
+  }
+}
+
+.mono {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+}
+
+/* Flat Editorial Buttons */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--s8);
+  min-height: 44px;
+  padding: var(--s8) var(--s24);
+  border-radius: var(--r-sm);
+  border: 1px solid var(--line-strong);
+  background-color: var(--surface);
+  color: var(--ink);
+  font-size: 0.875rem;
+  font-weight: 600;
+  text-decoration: none;
+  line-height: 1.2;
+  transition: background-color 0.15s ease, border-color 0.15s ease, color 0.15s ease;
+}
+
+.btn:hover {
+  background-color: var(--surface-subtle);
+  border-color: var(--ink-body);
+  color: var(--ink);
+}
+
+.btn-primary {
+  background-color: var(--brand);
+  border-color: var(--brand);
+  color: #ffffff;
+}
+
+.btn-primary:hover {
+  background-color: var(--brand-hover);
+  border-color: var(--brand-hover);
+  color: #ffffff;
+}
+
+.btn-sm {
+  min-height: 40px;
+  padding: var(--s8) var(--s16);
+  font-size: 0.8125rem;
+}
+
+.btn[disabled] {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+
+/* Semantic Status Tags */
+.tag {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--s8);
+  padding: 4px 10px;
+  border-radius: var(--r-sm);
+  border: 1px solid var(--line);
+  background-color: var(--surface-subtle);
+  color: var(--ink-body);
+  font-size: 0.75rem;
+  font-weight: 600;
+  line-height: 1.2;
+  white-space: nowrap;
+}
+
+.tag-ok {
+  background-color: var(--ok-bg);
+  border-color: var(--ok-line);
+  color: var(--ok-ink);
+}
+
+.tag-warn {
+  background-color: var(--warn-bg);
+  border-color: var(--warn-line);
+  color: var(--warn-ink);
+}
+
+.tag-danger {
+  background-color: var(--danger-bg);
+  border-color: var(--danger-line);
+  color: var(--danger-ink);
+}
+
+.tag-dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background-color: currentColor;
+  flex-shrink: 0;
+}
+
+/* Form Controls */
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: var(--s4);
+}
+
+.field-label {
+  font-size: 0.8125rem;
+  font-weight: 600;
+  color: var(--ink-body);
+}
+
+.input,
+.select {
+  min-height: 44px;
+  width: 100%;
+  padding: var(--s8) var(--s16);
+  border-radius: var(--r-sm);
+  border: 1px solid var(--line-strong);
+  background-color: var(--surface);
+  color: var(--ink);
+  font-size: 0.9375rem;
+}
+
+.input:focus,
+.select:focus {
+  border-color: var(--brand);
+}
+
+/* Page Band Header (used cleanly on subpages) */
+.page-header {
+  background-color: var(--surface);
+  border-bottom: 1px solid var(--line);
+  padding-top: var(--s32);
+  padding-bottom: var(--s32);
+}
+
+@media (min-width: 768px) {
+  .page-header {
+    padding-top: var(--s48);
+    padding-bottom: var(--s48);
+  }
+}
+
+.page-header-row {
+  display: flex;
+  flex-direction: column;
+  gap: var(--s16);
+}
+
+@media (min-width: 768px) {
+  .page-header-row {
+    flex-direction: row;
+    align-items: flex-end;
+    justify-content: space-between;
+    gap: var(--s32);
+  }
+}
+
+.page-kicker {
+  font-size: 0.8125rem;
+  font-weight: 600;
+  color: var(--brand);
+  margin-bottom: var(--s8);
+}
+
+.page-title {
+  font-size: 1.875rem;
+}
+
+@media (min-width: 768px) {
+  .page-title {
+    font-size: 2.375rem;
+  }
+}
+
+.page-lead {
+  margin-top: var(--s8);
+  font-size: 1rem;
+  color: var(--ink-body);
+  max-width: 64ch;
+}
+
+.page-body {
+  padding-top: var(--s32);
+  padding-bottom: var(--s64);
+}
+
+@media (min-width: 768px) {
+  .page-body {
+    padding-top: var(--s48);
+    padding-bottom: var(--s64);
+  }
+}
+
+/* Clean Surface Panel */
+.panel {
+  background-color: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--r-md);
+  padding: var(--s24);
+}
+
+@media (min-width: 768px) {
+  .panel {
+    padding: var(--s32);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  * {
+    transition: none !important;
+  }
+}
