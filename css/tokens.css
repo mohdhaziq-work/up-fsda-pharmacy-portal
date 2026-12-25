@@ -1,0 +1,66 @@
+/* UP FSDA Hospital Pharmacy Compliance Portal - Design Tokens
+ * Strict 4 / 8 / 16 / 24 / 32 / 48 / 64 spacing scale.
+ * Flat Swiss medical ledger palette with hairline dividers (no gradients, no shadows).
+ */
+
+:root {
+  /* Brand & Surface Palette */
+  --color-brand: #0e5a5a;
+  --color-brand-hover: #0a4444;
+  --color-brand-tint: #edf5f4;
+  --color-brand-border: #b8d3d1;
+
+  --color-bg: #f6f8f7;
+  --color-surface: #ffffff;
+  --color-surface-muted: #f0f4f3;
+
+  --color-ink: #111c1c;
+  --color-ink-secondary: #374848;
+  --color-ink-muted: #526565;
+
+  --color-border: #d5dfdd;
+  --color-border-strong: #9fb2af;
+
+  /* Semantic Clinical Status Colors (Flat, High Contrast) */
+  --color-ok-text: #14532d;
+  --color-ok-bg: #ecfdf3;
+  --color-ok-border: #a7dfc0;
+
+  --color-warn-text: #78350f;
+  --color-warn-bg: #fef7e6;
+  --color-warn-border: #e5c994;
+
+  --color-danger-text: #881337;
+  --color-danger-bg: #fdf2f4;
+  --color-danger-border: #edb9c5;
+
+  /* Typography */
+  --font-serif: 'Source Serif 4', Georgia, 'Times New Roman', serif;
+  --font-sans: 'IBM Plex Sans', 'Noto Sans Devanagari', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --font-mono: 'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+
+  /* Type Scale */
+  --text-xs: 0.75rem;     /* 12px */
+  --text-sm: 0.875rem;    /* 14px */
+  --text-base: 1rem;      /* 16px */
+  --text-lg: 1.125rem;    /* 18px */
+  --text-xl: 1.375rem;    /* 22px */
+  --text-2xl: 1.75rem;    /* 28px */
+  --text-3xl: 2.125rem;   /* 34px */
+
+  /* Spacing Scale (strictly 4 / 8 / 16 / 24 / 32 / 48 / 64) */
+  --space-4: 4px;
+  --space-8: 8px;
+  --space-16: 16px;
+  --space-24: 24px;
+  --space-32: 32px;
+  --space-48: 48px;
+  --space-64: 64px;
+
+  /* Radii (crisp institutional corners, no pill buttons) */
+  --radius-sm: 2px;
+  --radius-md: 4px;
+
+  /* Layout */
+  --container-max: 1180px;
+}

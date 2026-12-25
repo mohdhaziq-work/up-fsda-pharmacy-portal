@@ -1,0 +1,248 @@
+/* Phase 4: Pharmacy Staff Weekly CSV Uploader, Compliance Validator & Audit Log */
+
+.upload-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--space-24);
+}
+
+@media (min-width: 960px) {
+  .upload-grid {
+    grid-template-columns: 1.2fr 1fr;
+    align-items: start;
+  }
+}
+
+.dropzone {
+  border: 1px dashed var(--color-border-strong);
+  border-radius: var(--radius-md);
+  background-color: var(--color-surface-muted);
+  padding: var(--space-24);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-16);
+}
+
+.dropzone.is-dragover {
+  border-color: var(--color-brand);
+  background-color: var(--color-brand-tint);
+}
+
+.dropzone-title {
+  font-family: var(--font-serif);
+  font-size: var(--text-lg);
+  font-weight: 600;
+  color: var(--color-ink);
+}
+
+.dropzone-copy {
+  font-size: var(--text-sm);
+  color: var(--color-ink-secondary);
+}
+
+.dropzone-cols {
+  font-size: var(--text-xs);
+  color: var(--color-ink-muted);
+  background-color: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-sm);
+  padding: var(--space-8) var(--space-16);
+  word-break: break-word;
+}
+
+.upload-btn-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-8);
+}
+
+.file-input-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+}
+
+/* Validation Result Box */
+.validation-box {
+  margin-top: var(--space-24);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  background-color: var(--color-surface);
+  overflow: hidden;
+}
+
+.validation-box[hidden] {
+  display: none;
+}
+
+.validation-header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-16);
+  padding: var(--space-16);
+  background-color: var(--color-surface-muted);
+  border-bottom: 1px solid var(--color-border);
+}
+
+.validation-stats {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  border-bottom: 1px solid var(--color-border);
+}
+
+@media (min-width: 640px) {
+  .validation-stats {
+    grid-template-columns: repeat(4, 1fr);
+  }
+}
+
+.validation-stat {
+  padding: var(--space-16);
+  border-right: 1px solid var(--color-border);
+  border-bottom: 1px solid var(--color-border);
+}
+
+@media (min-width: 640px) {
+  .validation-stat {
+    border-bottom: 0;
+  }
+
+  .validation-stat:last-child {
+    border-right: 0;
+  }
+}
+
+.validation-stat-label {
+  font-size: var(--text-xs);
+  color: var(--color-ink-muted);
+}
+
+.validation-stat-num {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+  font-size: var(--text-xl);
+  font-weight: 600;
+  margin-top: var(--space-4);
+}
+
+.validation-issues {
+  padding: var(--space-16);
+  border-bottom: 1px solid var(--color-border);
+}
+
+.issue-list {
+  list-style: none;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-8);
+  font-size: var(--text-xs);
+}
+
+.issue-item-err {
+  padding: var(--space-8) var(--space-16);
+  border: 1px solid var(--color-danger-border);
+  border-radius: var(--radius-sm);
+  background-color: var(--color-danger-bg);
+  color: var(--color-danger-text);
+}
+
+.issue-item-warn {
+  padding: var(--space-8) var(--space-16);
+  border: 1px solid var(--color-warn-border);
+  border-radius: var(--radius-sm);
+  background-color: var(--color-warn-bg);
+  color: var(--color-warn-text);
+}
+
+.validation-footer {
+  padding: var(--space-16);
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-16);
+  background-color: var(--color-surface-muted);
+}
+
+.publish-banner {
+  margin-top: var(--space-16);
+  padding: var(--space-16);
+  border: 1px solid var(--color-ok-border);
+  border-radius: var(--radius-md);
+  background-color: var(--color-ok-bg);
+  color: var(--color-ok-text);
+  font-size: var(--text-sm);
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-16);
+}
+
+/* Weekly Audit History Card */
+.audit-panel {
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  background-color: var(--color-surface);
+  overflow: hidden;
+}
+
+.audit-panel-header {
+  padding: var(--space-16);
+  background-color: var(--color-brand-tint);
+  border-bottom: 1px solid var(--color-brand-border);
+}
+
+.audit-panel-title {
+  font-family: var(--font-serif);
+  font-size: var(--text-base);
+  font-weight: 600;
+  color: var(--color-ink);
+}
+
+.audit-panel-sub {
+  font-size: var(--text-xs);
+  color: var(--color-ink-secondary);
+  margin-top: var(--space-4);
+}
+
+.audit-list {
+  list-style: none;
+  padding: 0;
+}
+
+.audit-item {
+  padding: var(--space-16);
+  border-bottom: 1px solid var(--color-border);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+}
+
+.audit-item:last-child {
+  border-bottom: 0;
+}
+
+.audit-item-top {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-8);
+}
+
+.audit-date {
+  font-size: var(--text-sm);
+  font-weight: 600;
+  color: var(--color-ink);
+}
+
+.audit-meta {
+  font-size: var(--text-xs);
+  color: var(--color-ink-secondary);
+}

@@ -1,0 +1,69 @@
+/* Phase 3 Data: 48 Specimen Indian Hospital Medicines & Surgical Consumables
+ * Illustrative PTR (Price to Retailer), PTC (Price to Consumer), and MRP figures for demonstration.
+ */
+
+window.INITIAL_MEDICINE_STOCK = [
+  /* Antibiotics & Anti-Infectives */
+  { sku: 'MED-101', brand: 'Augmentin 625 Duo Tablet', generic: 'Amoxycillin 500mg + Clavulanic Acid 125mg', manufacturer: 'GlaxoSmithKline Pharmaceuticals', category: 'Antibiotics', pack: 'Strip of 10 Tablets', schedule: 'Schedule H', stockStatus: 'in_stock', ptr: 158.40, ptc: 198.00, mrp: 223.15 },
+  { sku: 'MED-102', brand: 'Clavam 625 Tablet', generic: 'Amoxycillin 500mg + Clavulanic Acid 125mg', manufacturer: 'Alkem Laboratories', category: 'Antibiotics', pack: 'Strip of 10 Tablets', schedule: 'Schedule H', stockStatus: 'in_stock', ptr: 136.20, ptc: 176.00, mrp: 201.70 },
+  { sku: 'MED-103', brand: 'Moxikind-CV 625 Tablet', generic: 'Amoxycillin 500mg + Clavulanic Acid 125mg', manufacturer: 'Mankind Pharma', category: 'Antibiotics', pack: 'Strip of 10 Tablets', schedule: 'Schedule H', stockStatus: 'in_stock', ptr: 112.50, ptc: 152.00, mrp: 178.50 },
+  { sku: 'MED-104', brand: 'Monocef 1g IV/IM Injection', generic: 'Ceftriaxone 1g Injection', manufacturer: 'Aristo Pharmaceuticals', category: 'Antibiotics', pack: '1 Vial + Sterile Water', schedule: 'Schedule H1', stockStatus: 'in_stock', ptr: 39.60, ptc: 54.00, mrp: 68.40 },
+  { sku: 'MED-105', brand: 'Xone 1g IV Injection', generic: 'Ceftriaxone 1g Injection', manufacturer: 'Alkem Laboratories', category: 'Antibiotics', pack: '1 Vial + Sterile Water', schedule: 'Schedule H1', stockStatus: 'in_stock', ptr: 36.80, ptc: 49.50, mrp: 64.90 },
+  { sku: 'MED-106', brand: 'Meronem 1g IV Injection', generic: 'Meropenem 1g Injection', manufacturer: 'Pfizer India', category: 'Antibiotics', pack: '1 Vial (ICU Use)', schedule: 'Schedule H1', stockStatus: 'in_stock', ptr: 842.00, ptc: 1120.00, mrp: 1385.00 },
+  { sku: 'MED-107', brand: 'Merocrit 1g IV Injection', generic: 'Meropenem 1g Injection', manufacturer: 'Cipla Ltd', category: 'Antibiotics', pack: '1 Vial (ICU Use)', schedule: 'Schedule H1', stockStatus: 'low_stock', ptr: 615.00, ptc: 860.00, mrp: 1140.00 },
+  { sku: 'MED-108', brand: 'Piptaz 4.5g IV Injection', generic: 'Piperacillin 4g + Tazobactam 500mg Injection', manufacturer: 'Cipla Ltd', category: 'Antibiotics', pack: '1 Vial', schedule: 'Schedule H1', stockStatus: 'in_stock', ptr: 238.00, ptc: 345.00, mrp: 446.00 },
+  { sku: 'MED-109', brand: 'Azithral 500 Tablet', generic: 'Azithromycin 500mg', manufacturer: 'Alembic Pharmaceuticals', category: 'Antibiotics', pack: 'Strip of 5 Tablets', schedule: 'Schedule H', stockStatus: 'in_stock', ptr: 86.10, ptc: 114.00, mrp: 131.90 },
+  { sku: 'MED-110', brand: 'Azee 500 Tablet', generic: 'Azithromycin 500mg', manufacturer: 'Cipla Ltd', category: 'Antibiotics', pack: 'Strip of 5 Tablets', schedule: 'Schedule H', stockStatus: 'in_stock', ptr: 82.40, ptc: 109.00, mrp: 126.50 },
+  { sku: 'MED-111', brand: 'Taxim-O 200 Tablet', generic: 'Cefixime 200mg', manufacturer: 'Alkem Laboratories', category: 'Antibiotics', pack: 'Strip of 10 Tablets', schedule: 'Schedule H1', stockStatus: 'in_stock', ptr: 78.20, ptc: 104.00, mrp: 119.50 },
+
+  /* Analgesics, Fever & Anti-Inflammatory */
+  { sku: 'MED-201', brand: 'Dolo 650 Tablet', generic: 'Paracetamol 650mg', manufacturer: 'Micro Labs Ltd', category: 'Analgesics & Fever', pack: 'Strip of 15 Tablets', schedule: 'OTC', stockStatus: 'in_stock', ptr: 24.10, ptc: 31.50, mrp: 33.75 },
+  { sku: 'MED-202', brand: 'Calpol 650 Tablet', generic: 'Paracetamol 650mg', manufacturer: 'GlaxoSmithKline Pharmaceuticals', category: 'Analgesics & Fever', pack: 'Strip of 15 Tablets', schedule: 'OTC', stockStatus: 'in_stock', ptr: 23.40, ptc: 30.00, mrp: 32.10 },
+  { sku: 'MED-203', brand: 'Pacimol 650 Tablet', generic: 'Paracetamol 650mg', manufacturer: 'Ipca Laboratories', category: 'Analgesics & Fever', pack: 'Strip of 15 Tablets', schedule: 'OTC', stockStatus: 'in_stock', ptr: 21.80, ptc: 28.00, mrp: 30.50 },
+  { sku: 'MED-204', brand: 'Kabimol 1g IV Infusion', generic: 'Paracetamol 1000mg / 100ml IV Infusion', manufacturer: 'Fresenius Kabi India', category: 'Analgesics & Fever', pack: '100ml Bottle', schedule: 'Schedule H', stockStatus: 'in_stock', ptr: 142.00, ptc: 215.00, mrp: 298.00 },
+  { sku: 'MED-205', brand: 'Zerodol-SP Tablet', generic: 'Aceclofenac 100mg + Paracetamol 325mg + Serratiopeptidase 15mg', manufacturer: 'Ipca Laboratories', category: 'Analgesics & Fever', pack: 'Strip of 10 Tablets', schedule: 'Schedule H', stockStatus: 'in_stock', ptr: 88.60, ptc: 112.00, mrp: 127.00 },
+  { sku: 'MED-206', brand: 'Dynapar AQ 75mg Injection', generic: 'Diclofenac Sodium 75mg / 1ml Injection', manufacturer: 'Troikaa Pharmaceuticals', category: 'Analgesics & Fever', pack: '1ml Ampoule', schedule: 'Schedule H', stockStatus: 'in_stock', ptr: 18.40, ptc: 26.00, mrp: 31.80 },
+  { sku: 'MED-207', brand: 'Ultracet Tablet', generic: 'Tramadol 37.5mg + Paracetamol 325mg', manufacturer: 'Janssen Pharmaceuticals', category: 'Analgesics & Fever', pack: 'Strip of 15 Tablets', schedule: 'Schedule H1', stockStatus: 'low_stock', ptr: 182.50, ptc: 234.00, mrp: 262.00 },
+
+  /* Cardiac & Antihypertensives */
+  { sku: 'MED-301', brand: 'Telma 40 Tablet', generic: 'Telmisartan 40mg', manufacturer: 'Glenmark Pharmaceuticals', category: 'Cardiac & BP', pack: 'Strip of 15 Tablets', schedule: 'Schedule H', stockStatus: 'in_stock', ptr: 168.00, ptc: 212.00, mrp: 244.50 },
+  { sku: 'MED-302', brand: 'Tazloc 40 Tablet', generic: 'Telmisartan 40mg', manufacturer: 'USV Private Ltd', category: 'Cardiac & BP', pack: 'Strip of 15 Tablets', schedule: 'Schedule H', stockStatus: 'in_stock', ptr: 141.00, ptc: 182.00, mrp: 210.00 },
+  { sku: 'MED-303', brand: 'Atorva 20 Tablet', generic: 'Atorvastatin 20mg', manufacturer: 'Zydus Healthcare', category: 'Cardiac & BP', pack: 'Strip of 15 Tablets', schedule: 'Schedule H', stockStatus: 'in_stock', ptr: 146.50, ptc: 186.00, mrp: 214.00 },
+  { sku: 'MED-304', brand: 'Lipvas 20 Tablet', generic: 'Atorvastatin 20mg', manufacturer: 'Cipla Ltd', category: 'Cardiac & BP', pack: 'Strip of 15 Tablets', schedule: 'Schedule H', stockStatus: 'in_stock', ptr: 132.40, ptc: 169.00, mrp: 196.00 },
+  { sku: 'MED-305', brand: 'Ecosprin 75 Tablet', generic: 'Aspirin 75mg Gastro-Resistant', manufacturer: 'USV Private Ltd', category: 'Cardiac & BP', pack: 'Strip of 14 Tablets', schedule: 'Schedule H', stockStatus: 'in_stock', ptr: 3.90, ptc: 5.20, mrp: 5.55 },
+  { sku: 'MED-306', brand: 'Clopilet 75 Tablet', generic: 'Clopidogrel 75mg', manufacturer: 'Sun Pharmaceutical Industries', category: 'Cardiac & BP', pack: 'Strip of 15 Tablets', schedule: 'Schedule H', stockStatus: 'in_stock', ptr: 71.20, ptc: 94.00, mrp: 108.50 },
+  { sku: 'MED-307', brand: 'Amlong 5 Tablet', generic: 'Amlodipine 5mg', manufacturer: 'Micro Labs Ltd', category: 'Cardiac & BP', pack: 'Strip of 15 Tablets', schedule: 'Schedule H', stockStatus: 'in_stock', ptr: 31.80, ptc: 42.00, mrp: 48.20 },
+  { sku: 'MED-308', brand: 'Met XL 25 Tablet', generic: 'Metoprolol Succinate 25mg Extended Release', manufacturer: 'Ajanta Pharma', category: 'Cardiac & BP', pack: 'Strip of 20 Tablets', schedule: 'Schedule H', stockStatus: 'in_stock', ptr: 69.50, ptc: 89.00, mrp: 102.40 },
+
+  /* Diabetes & Endocrine */
+  { sku: 'MED-401', brand: 'Glycomet-GP 1 Tablet', generic: 'Glimepiride 1mg + Metformin 500mg SR', manufacturer: 'USV Private Ltd', category: 'Diabetes & Endocrine', pack: 'Strip of 15 Tablets', schedule: 'Schedule H', stockStatus: 'in_stock', ptr: 108.00, ptc: 138.00, mrp: 158.90 },
+  { sku: 'MED-402', brand: 'Human Mixtard 30/70 40IU/ml', generic: 'Biphasic Isophane Human Insulin 30/70', manufacturer: 'Novo Nordisk India', category: 'Diabetes & Endocrine', pack: '10ml Cold-Chain Vial', schedule: 'Schedule H', stockStatus: 'in_stock', ptr: 129.00, ptc: 156.00, mrp: 171.80 },
+  { sku: 'MED-403', brand: 'Lantus SoloStar 100IU/ml Pen', generic: 'Insulin Glargine 100IU/ml', manufacturer: 'Sanofi India', category: 'Diabetes & Endocrine', pack: '3ml Prefilled Pen (Cold Chain)', schedule: 'Schedule H', stockStatus: 'low_stock', ptr: 548.00, ptc: 655.00, mrp: 721.00 },
+  { sku: 'MED-404', brand: 'Thyronorm 50mcg Tablet', generic: 'Levothyroxine Sodium 50mcg', manufacturer: 'Abbott India', category: 'Diabetes & Endocrine', pack: 'Bottle of 120 Tablets', schedule: 'Schedule H', stockStatus: 'in_stock', ptr: 162.00, ptc: 198.00, mrp: 224.00 },
+
+  /* Gastroenterology & IV Fluids */
+  { sku: 'MED-501', brand: 'Pan 40 IV Injection', generic: 'Pantoprazole 40mg IV Injection', manufacturer: 'Alkem Laboratories', category: 'Gastro & IV Fluids', pack: '1 Vial', schedule: 'Schedule H', stockStatus: 'in_stock', ptr: 31.50, ptc: 44.00, mrp: 56.20 },
+  { sku: 'MED-502', brand: 'Pantocid IV 40mg Injection', generic: 'Pantoprazole 40mg IV Injection', manufacturer: 'Sun Pharmaceutical Industries', category: 'Gastro & IV Fluids', pack: '1 Vial', schedule: 'Schedule H', stockStatus: 'in_stock', ptr: 33.20, ptc: 46.50, mrp: 58.90 },
+  { sku: 'MED-503', brand: 'Pan-D Capsule', generic: 'Pantoprazole 40mg + Domperidone 30mg SR', manufacturer: 'Alkem Laboratories', category: 'Gastro & IV Fluids', pack: 'Strip of 15 Capsules', schedule: 'Schedule H', stockStatus: 'in_stock', ptr: 148.00, ptc: 186.00, mrp: 214.00 },
+  { sku: 'MED-504', brand: 'Ondem 4mg / 2ml Injection', generic: 'Ondansetron 4mg Injection', manufacturer: 'Alkem Laboratories', category: 'Gastro & IV Fluids', pack: '2ml Ampoule', schedule: 'Schedule H', stockStatus: 'in_stock', ptr: 9.80, ptc: 14.00, mrp: 16.50 },
+  { sku: 'MED-505', brand: 'Normal Saline 0.9% IV 500ml', generic: 'Sodium Chloride 0.9% w/v IV Fluid', manufacturer: 'Otsuka Pharmaceutical India', category: 'Gastro & IV Fluids', pack: '500ml FFS Bottle', schedule: 'Schedule H', stockStatus: 'in_stock', ptr: 24.50, ptc: 36.00, mrp: 44.80 },
+  { sku: 'MED-506', brand: 'Ringer Lactate IV 500ml', generic: 'Compound Sodium Lactate IV Fluid', manufacturer: 'Baxter India', category: 'Gastro & IV Fluids', pack: '500ml Bottle', schedule: 'Schedule H', stockStatus: 'in_stock', ptr: 29.00, ptc: 43.00, mrp: 52.60 },
+  { sku: 'MED-507', brand: 'DNS 5% Dextrose + 0.9% NaCl', generic: 'Dextrose 5% + Sodium Chloride 0.9% IV', manufacturer: 'Otsuka Pharmaceutical India', category: 'Gastro & IV Fluids', pack: '500ml FFS Bottle', schedule: 'Schedule H', stockStatus: 'in_stock', ptr: 26.20, ptc: 39.00, mrp: 48.00 },
+
+  /* Respiratory & Critical Care */
+  { sku: 'MED-601', brand: 'Duolin Respules 2.5ml', generic: 'Levosalbutamol 1.25mg + Ipratropium 500mcg', manufacturer: 'Cipla Ltd', category: 'Respiratory & ICU', pack: 'Pack of 5 Respules', schedule: 'Schedule H', stockStatus: 'in_stock', ptr: 88.40, ptc: 112.00, mrp: 129.00 },
+  { sku: 'MED-602', brand: 'Budecort 0.5mg Respules', generic: 'Budesonide 0.5mg Nebuliser Suspension', manufacturer: 'Cipla Ltd', category: 'Respiratory & ICU', pack: 'Pack of 5 Respules', schedule: 'Schedule H', stockStatus: 'in_stock', ptr: 96.50, ptc: 121.00, mrp: 138.50 },
+  { sku: 'MED-603', brand: 'Montair-LC Tablet', generic: 'Montelukast 10mg + Levocetirizine 5mg', manufacturer: 'Cipla Ltd', category: 'Respiratory & ICU', pack: 'Strip of 15 Tablets', schedule: 'Schedule H', stockStatus: 'in_stock', ptr: 215.00, ptc: 268.00, mrp: 312.00 },
+  { sku: 'MED-604', brand: 'Primacort 100mg Injection', generic: 'Hydrocortisone Sodium Succinate 100mg', manufacturer: 'Macleods Pharmaceuticals', category: 'Respiratory & ICU', pack: '1 Vial', schedule: 'Schedule H', stockStatus: 'in_stock', ptr: 32.40, ptc: 44.00, mrp: 52.80 },
+  { sku: 'MED-605', brand: 'Human Albumin 20% 100ml IV', generic: 'Human Normal Albumin 20% Solution', manufacturer: 'Reliance Life Sciences', category: 'Respiratory & ICU', pack: '100ml Infusion Vial', schedule: 'Schedule H', stockStatus: 'out_of_stock', ptr: 3120.00, ptc: 3890.00, mrp: 4480.00 },
+
+  /* Nutrition & Nephrology */
+  { sku: 'MED-701', brand: 'Shelcal 500 Tablet', generic: 'Elemental Calcium 500mg + Vitamin D3 250IU', manufacturer: 'Torrent Pharmaceuticals', category: 'Nutrition & Supplements', pack: 'Strip of 15 Tablets', schedule: 'OTC', stockStatus: 'in_stock', ptr: 104.50, ptc: 132.00, mrp: 149.20 },
+  { sku: 'MED-702', brand: 'Neurobion Forte Tablet', generic: 'Vitamin B-Complex Forte with B12', manufacturer: 'Procter & Gamble Health', category: 'Nutrition & Supplements', pack: 'Strip of 30 Tablets', schedule: 'OTC', stockStatus: 'in_stock', ptr: 31.80, ptc: 40.50, mrp: 44.90 },
+
+  /* Surgical Consumables & Medical Devices */
+  { sku: 'CON-801', brand: 'Vasofix Braunule 20G IV Cannula', generic: 'IV Cannula 20G with Injection Port', manufacturer: 'B. Braun Medical India', category: 'Surgical Consumables', pack: '1 Sterile Unit', schedule: 'Consumable', stockStatus: 'in_stock', ptr: 68.00, ptc: 110.00, mrp: 158.00 },
+  { sku: 'CON-802', brand: 'Romsons Foley Catheter 16Fr', generic: '2-Way Silicone Coated Foley Balloon Catheter 16Fr', manufacturer: 'Romsons Scientific', category: 'Surgical Consumables', pack: '1 Sterile Unit', schedule: 'Consumable', stockStatus: 'in_stock', ptr: 92.00, ptc: 145.00, mrp: 215.00 },
+  { sku: 'CON-803', brand: 'Dispovan 5ml Syringe with Needle', generic: 'Single-Use Sterile Syringe 5ml (24G)', manufacturer: 'Hindustan Syringes & Medical Devices', category: 'Surgical Consumables', pack: '1 Sterile Unit', schedule: 'Consumable', stockStatus: 'in_stock', ptr: 4.80, ptc: 8.50, mrp: 13.00 },
+  { sku: 'CON-804', brand: 'Surgiwear Sterile Surgical Gloves 7.5', generic: 'Powder-Free Latex Surgical Gloves Size 7.5', manufacturer: 'G. Surgiwear Ltd', category: 'Surgical Consumables', pack: '1 Sterile Pair', schedule: 'Consumable', stockStatus: 'low_stock', ptr: 26.50, ptc: 42.00, mrp: 65.00 }
+];
